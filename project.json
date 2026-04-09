@@ -1,0 +1,22 @@
+{
+  "overview": "FamilyLocate is a browser-based live location sharing app for families. Generate a unique link, send it to a family member, they open it and grant location permission — their live location appears on an interactive map with real-time updates every 3 seconds. No login required, just a link.",
+  "features": [
+    "Link-based live location sharing — no login or accounts needed",
+    "Interactive map with real-time location updates every 3 seconds",
+    "Family member controls their own sharing with a Stop Sharing button",
+    "Simple, intuitive interface designed for anyone to use easily",
+    "24-hour session expiry for privacy and safety",
+    "Works entirely in the browser with explicit location permission consent"
+  ],
+  "category": "family-lifestyle",
+  "tags": [
+    "location",
+    "family",
+    "tracking",
+    "maps",
+    "real-time",
+    "privacy",
+    "no-login"
+  ],
+  "last_updated": "2026-04-09T10:58:33.547Z"
+}

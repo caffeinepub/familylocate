@@ -1,0 +1,15 @@
+type SessionId = text;
+type LocationUpdate = 
+ record {
+   accuracy: float64;
+   latitude: float64;
+   longitude: float64;
+   timestamp: int;
+ };
+service : {
+  createSession: () -> (SessionId);
+  getSession: (sessionId: SessionId) -> (opt LocationUpdate) query;
+  listActiveSessions: () -> (vec SessionId) query;
+  updateLocation: (sessionId: SessionId, latitude: float64, longitude:
+   float64, accuracy: float64) -> (bool);
+}
